@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartElectro B2B - Premium Electrical & EV Marketplace</title>
+  <meta name="description" content="India's leading B2B Marketplace Platform for electrical, OEM induction, solar systems, and EV chargers. Buy in bulk or post RFQs.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Premium Glassmorphic Header -->
+  <header class="header-glass">
+    <div class="header-container">
+      
+      <!-- Logo -->
+      <div class="logo-wrapper" id="btn-nav-home">
+        <span>⚡ SmartElectro B2B</span>
+      </div>
+
+      <!-- Live Smart Search -->
+      <div class="search-bar-container">
+        <div class="search-input-wrapper">
+          <input type="text" class="search-input" id="global-search-input" placeholder="Search products, brands, or categories..." autocomplete="off">
+          <span class="search-icon">🔍</span>
+        </div>
+        <!-- Search suggestions dropdown -->
+        <div class="suggest-dropdown" id="search-suggest-dropdown"></div>
+      </div>
+
+      <!-- Actions & Switches -->
+      <div class="nav-actions">
+        <!-- Main Links -->
+        <span class="nav-link active" id="btn-link-marketplace">Marketplace</span>
+        <span class="nav-link" id="btn-link-rfq">Request Quote (RFQ)</span>
+        
+        <!-- Role Selection Switcher -->
+        <div class="role-switcher">
+          <button class="role-btn active" id="btn-role-buyer" data-role="buyer">Buyer</button>
+          <button class="role-btn" id="btn-role-supplier" data-role="supplier">Supplier</button>
+          <button class="role-btn" id="btn-role-admin" data-role="admin">Admin</button>
+        </div>
+
+        <!-- Cart Trigger -->
+        <button class="cart-icon-btn" id="btn-nav-cart" title="View Cart">
+          🛒 <span class="cart-badge" id="cart-badge-count">0</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button class="theme-toggle-btn" id="btn-theme-toggle" title="Toggle Light/Dark Mode">
+          ☀️
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main View Container (Dynamic views rendered here) -->
+  <main id="app-view-container">
+    <!-- Dynamic views load here -->
+  </main>
+
+  <!-- Global Modal System (used for details, forms, PDF generation) -->
+  <div class="modal-overlay" id="global-modal">
+    <div class="modal-content-card">
+      <button class="modal-close-btn" id="btn-close-modal">×</button>
+      <div id="modal-body-content">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-msg" id="toast-notification">Notification Message</div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col footer-logo-desc">
+        <h3>SmartElectro</h3>
+        <p>Connecting bulk buyers, wholesalers, and manufacturers across the EV and electrical industries in a modern, streamlined B2B ecosystem.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Main Categories</h5>
+        <ul>
+          <li><a href="#" class="cat-footer-link" data-cat="ev-chargers">EV Chargers</a></li>
+          <li><a href="#" class="cat-footer-link" data-cat="induction-systems">Induction Systems</a></li>
+          <li><a href="#" class="cat-footer-link" data-cat="industrial-equip">Industrial Equipments</a></li>
+          <li><a href="#" class="cat-footer-link" data-cat="solar-energy">Solar Energy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>B2B Services</h5>
+        <ul>
+          <li><a href="#" id="footer-btn-rfq">Post a Requirement (RFQ)</a></li>
+          <li><a href="#" id="footer-btn-verify">GST Verification Info</a></li>
+          <li><a href="#" id="footer-btn-supplier-join">Become a Supplier</a></li>
+          <li><a href="#" id="footer-btn-admin">Admin Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact & Help</h5>
+        <ul>
+          <li><a href="#">B2B Support: support@smartelectro.in</a></li>
+          <li><a href="#">Toll Free: 1800-456-9999</a></li>
+          <li><a href="#">GST Registry Office, New Delhi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SmartElectro.in. Prepared for Development Showcase. All rights reserved.</p>
+      <p>GST Verified Platform • ISO 9001 Certified OEM Network</p>
+    </div>
+  </footer>
+
+  <!-- Application Logic (Main Entrypoint) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
